@@ -1,0 +1,1 @@
+ /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/flutter_build/e76834458e6cc5b00c51233874db1eac/native_assets.json: 
