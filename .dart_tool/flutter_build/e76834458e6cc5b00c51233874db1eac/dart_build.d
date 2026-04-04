@@ -1,1 +1,0 @@
- /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/flutter_build/e76834458e6cc5b00c51233874db1eac/dart_build_result.json:  /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/package_config.json /Users/bryan/AndroidStudioProjects/ritmia/pubspec.yaml /opt/homebrew/share/flutter/bin/cache/dart-sdk/version

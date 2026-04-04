@@ -66,5 +66,11 @@
 		<string>UIInterfaceOrientationLandscapeLeft</string>
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Ritmia necesita acceso a tu galería para adjuntar imágenes a tus publicaciones.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Ritmia necesita acceso a tu cámara para tomar fotos y compartirlas en la comunidad.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Ritmia necesita permiso para guardar imágenes en tu galería.</string>
 </dict>
 </plist>

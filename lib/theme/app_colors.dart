@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 class AppColors {
   // Primary & Accents
-  static const Color electricBlue = Color(0xFF2D5BFF);
+  static const Color electricBlue = Color.fromARGB(255, 45, 91, 255);
   static const Color cyanBright = Color(0xFF00E5FF);
   static const Color vibrantPurple = Color(0xFF7209B7);
   static const Color brightOrange = Color(0xFFFF5400);

@@ -1,0 +1,60 @@
+Running `(cd /Users/bryan/.pub-cache/hosted/pub.dev/objective_c-9.3.0/; ANDROID_HOME=/Users/bryan/Library/Android/sdk TMPDIR=/var/folders/pv/y8qs8sc56f77kl_thhkybpfc0000gn/T/ PATH=/Applications/Xcode.app/Contents/SharedFrameworks/SwiftBuild.framework/Versions/A/PlugIns/SWBBuildService.bundle/Contents/PlugIns/SWBUniversalPlatformPlugin.bundle/Contents/Frameworks/SWBUniversalPlatform.framework/Resources:/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin:/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/local/bin:/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/libexec:/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/usr/bin:/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/usr/local/bin:/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/local/bin:/Applications/Xcode.app/Contents/Developer/usr/bin:/Applications/Xcode.app/Contents/Developer/usr/local/bin:/Users/bryan/.codeium/windsurf/bin:/Users/bryan/.antigravity/antigravity/bin:/Users/bryan/.nvm/versions/node/v22.21.1/bin:/opt/gradle/gradle-8.11.1/bin:/opt/miniconda3/condabin:/Users/bryan/Library/Java/JavaVirtualMachines/ms-17.0.16/Contents/Home/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/Library/Frameworks/Python.framework/Versions/3.11/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/opt/pmk/env/global/bin:/Library/Apple/usr/bin:/usr/local/MacGPG2/bin HOME=/Users/bryan /opt/homebrew/share/flutter/bin/cache/dart-sdk/bin/dart --packages=/Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/package_config.json /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/objective_c/c43ab5f317/hook.dill --config=/Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/objective_c/c43ab5f317/input.json )`.
+INFO: 2026-04-01 15:34:20.896858: Running `/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang --version`.
+
+INFO: 2026-04-01 15:34:20.909759: Running `/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang --version`.
+
+INFO: 2026-04-01 15:34:20.922537: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.4.sdk -target arm64-apple-ios -mios-version-min=13 -c /Users/bryan/.pub-cache/hosted/pub.dev/objective_c-9.3.0/src/include/dart_api_dl.c -fpic -I src -o /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/obj/src/include/dart_api_dl.c.o
+
+INFO: 2026-04-01 15:34:20.922827: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.4.sdk -target arm64-apple-ios -mios-version-min=13 -c /Users/bryan/.pub-cache/hosted/pub.dev/objective_c-9.3.0/src/objective_c.c -fpic -I src -o /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/obj/src/objective_c.c.o
+
+INFO: 2026-04-01 15:34:20.922956: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.4.sdk -target arm64-apple-ios -mios-version-min=13 -x objective-c -fobjc-arc -c /Users/bryan/.pub-cache/hosted/pub.dev/objective_c-9.3.0/src/input_stream_adapter.m -fpic -I src -o /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/obj/src/input_stream_adapter.m.o
+
+INFO: 2026-04-01 15:34:20.923058: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.4.sdk -target arm64-apple-ios -mios-version-min=13 -x objective-c -fobjc-arc -c /Users/bryan/.pub-cache/hosted/pub.dev/objective_c-9.3.0/src/objective_c.m -fpic -I src -o /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/obj/src/objective_c.m.o
+
+INFO: 2026-04-01 15:34:20.923153: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.4.sdk -target arm64-apple-ios -mios-version-min=13 -x objective-c -fobjc-arc -c /Users/bryan/.pub-cache/hosted/pub.dev/objective_c-9.3.0/src/observer.m -fpic -I src -o /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/obj/src/observer.m.o
+
+INFO: 2026-04-01 15:34:20.923248: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.4.sdk -target arm64-apple-ios -mios-version-min=13 -x objective-c -fobjc-arc -c /Users/bryan/.pub-cache/hosted/pub.dev/objective_c-9.3.0/src/ns_number.m -fpic -I src -o /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/obj/src/ns_number.m.o
+
+INFO: 2026-04-01 15:34:20.923446: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.4.sdk -target arm64-apple-ios -mios-version-min=13 -x objective-c -fobjc-arc -c /Users/bryan/.pub-cache/hosted/pub.dev/objective_c-9.3.0/src/protocol.m -fpic -I src -o /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/obj/src/protocol.m.o
+
+INFO: 2026-04-01 15:34:20.923559: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.4.sdk -target arm64-apple-ios -mios-version-min=13 -x objective-c -fobjc-arc -c /Users/bryan/.pub-cache/hosted/pub.dev/objective_c-9.3.0/src/objective_c_bindings_generated.m -fpic -I src -o /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/obj/src/objective_c_bindings_generated.m.o
+
+INFO: 2026-04-01 15:34:20.991887: 
+INFO: 2026-04-01 15:34:20.991983: 
+INFO: 2026-04-01 15:34:20.992017: Generated /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/obj/src/objective_c.c.o
+
+INFO: 2026-04-01 15:34:20.992377: 
+INFO: 2026-04-01 15:34:20.992431: 
+INFO: 2026-04-01 15:34:20.992461: Generated /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/obj/src/include/dart_api_dl.c.o
+
+INFO: 2026-04-01 15:34:21.004876: 
+INFO: 2026-04-01 15:34:21.004916: 
+INFO: 2026-04-01 15:34:21.004928: Generated /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/obj/src/observer.m.o
+
+INFO: 2026-04-01 15:34:21.010255: 
+INFO: 2026-04-01 15:34:21.010284: 
+INFO: 2026-04-01 15:34:21.010295: Generated /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/obj/src/protocol.m.o
+
+INFO: 2026-04-01 15:34:21.115706: 
+INFO: 2026-04-01 15:34:21.115749: 
+INFO: 2026-04-01 15:34:21.115761: Generated /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/obj/src/ns_number.m.o
+
+INFO: 2026-04-01 15:34:21.122647: 
+INFO: 2026-04-01 15:34:21.122677: 
+INFO: 2026-04-01 15:34:21.122691: Generated /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/obj/src/objective_c.m.o
+
+INFO: 2026-04-01 15:34:21.124406: 
+INFO: 2026-04-01 15:34:21.124431: 
+INFO: 2026-04-01 15:34:21.124442: Generated /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/obj/src/input_stream_adapter.m.o
+
+INFO: 2026-04-01 15:34:21.138613: 
+INFO: 2026-04-01 15:34:21.138633: 
+INFO: 2026-04-01 15:34:21.138642: Generated /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/obj/src/objective_c_bindings_generated.m.o
+
+INFO: 2026-04-01 15:34:21.138940: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -shared -Wl,-encryptable -undefined dynamic_lookup -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.4.sdk -target arm64-apple-ios -mios-version-min=13 /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/obj/src/include/dart_api_dl.c.o /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/obj/src/objective_c.c.o /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/obj/src/input_stream_adapter.m.o /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/obj/src/objective_c.m.o /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/obj/src/observer.m.o /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/obj/src/ns_number.m.o /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/obj/src/protocol.m.o /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/obj/src/objective_c_bindings_generated.m.o -o /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/objective_c.dylib
+
+INFO: 2026-04-01 15:34:21.164395: 
+INFO: 2026-04-01 15:34:21.164444: ld: warning: -undefined dynamic_lookup is deprecated on iOS
+
+INFO: 2026-04-01 15:34:21.164465: Generated /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/objective_c.dylib
+

@@ -1,0 +1,1 @@
+ /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/flutter_build/a4377ae68767a3d22d65fd7cd03f9183/native_assets.json:  /Users/bryan/AndroidStudioProjects/ritmia/.dart_tool/hooks_runner/shared/objective_c/build/c43ab5f317/objective_c.dylib

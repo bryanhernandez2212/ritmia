@@ -36,6 +36,20 @@ dependencies:
   cupertino_icons: ^1.0.8
   google_fonts: ^8.0.2
   simple_animations: ^5.2.0
+  audioplayers: ^6.6.0
+  path_provider: ^2.1.5
+  confetti: ^0.7.0
+  model_viewer_plus: ^1.7.0
+  
+  # Firebase dependencies
+  firebase_core: ^4.6.0
+  firebase_auth: ^6.3.0
+  cloud_firestore: ^6.2.0
+  firebase_storage: ^13.2.0
+  firebase_analytics: ^12.2.0
+  share_plus: ^12.0.1
+  timeago: ^3.7.1
+  image_picker: ^1.2.1
 
 dev_dependencies:
   flutter_test:
@@ -58,6 +72,11 @@ flutter:
   # included with your application, so that you can use the icons in
   # the material Icons class.
   uses-material-design: true
+
+  assets:
+    - assets/audio/
+    - assets/images/
+    - assets/models/
 
   # To add assets to your application, add an assets section, like this:
   # assets:
